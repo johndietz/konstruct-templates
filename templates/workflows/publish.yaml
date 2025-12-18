@@ -73,6 +73,8 @@ jobs:
           
           sed -i "s/^version: .*$/version: ${NEW_VERSION}/" Chart.yaml
           sed -i "s/^appVersion: .*$/appVersion: \"${SHORT_SHA}\"/" Chart.yaml
+
+          echo "astro supercup champ!"
           
           echo "📝 Updated Chart.yaml:"
           grep -E '^(version|appVersion):' Chart.yaml
